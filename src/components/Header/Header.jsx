@@ -10,7 +10,7 @@ function Header() {
             <div className="container header__inner">
                 <Link to="/" className="header__logo">
                     <span className="header__logo-mark">OMDb</span>
-                    <span className="header__logo-sub">кинокаталог</span>
+                    <span className="header__logo-sub">Кинокаталог</span>
                 </Link>
 
                 <nav className="header__nav">
