@@ -1,19 +1,16 @@
-import MovieCard from '../MovieCard/MovieCard';
-import './MovieList.css';
+import MovieCard from "../MovieCard/MovieCard"
+import "./MovieList.css"
 
-function MovieList() {
-  return (
-    <ul className="movie-list">
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-      <li><MovieCard /></li>
-    </ul>
-  );
+function MovieList({ movies }) {
+    return (
+        <ul className="movie-list">
+            {movies.map((movie) => (
+                <li key={movie.imdbID}>
+                    <MovieCard movie={movie} />
+                </li>
+            ))}
+        </ul>
+    )
 }
 
-export default MovieList;
+export default MovieList
