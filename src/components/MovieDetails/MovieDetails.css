@@ -106,3 +106,8 @@
     grid-template-columns: 1fr;
   }
 }
+
+.movie-details__back {
+  display: inline-block;
+  text-decoration: none;
+}
